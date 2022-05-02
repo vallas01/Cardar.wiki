@@ -1,14 +1,35 @@
 # MVP
 
 1. User Profile
-* Name, Username, Password, CreatedAt, Bio, Email, State, UserId
-* Posts
+* User Login, create account, delete account, edit account
+* Can view other user's posts without login (get requests)
+* When they logout they are redirected to home page
+* Must authenticate user when making a post or edit
+* After user sign-in/sign-up user will be redirected to their profile page
+* User Profile can be returned in any users (signed in or not) search
+
 
 2. Car Posts
-* Year, Model, Make, Description, Color, Features(optional), accidents(optional), Selling(Boolean) -> Price
-* Comments
-* User
+* Signed in users can edit their car posts, and comment on other users' car posts
+* Signed in users can create car posts using car posts form
+* Posts can be returned in any users (signed in or not) search
+* Users can edit their own comments when signed in
+* 
 
-3. 
+3. Navigation
+* Can search for posts and users through a nav bar without needing to sign-in, and redirects the user to a search results page
+* Signed-in users will be redirected to a form to post a car when they press the "POST" button in nav
+* Nav bar will be displayed on the top of all pages
+* Sign-in and sign-up button will redirect users to each route
+
+4. Home Page
+* Lists top ten most recent car posts from newest to oldest
+* When user (signed in or not) clicks on a post the whole car post is displayed as a popup over the home page with information on the selected car
+* 
+
+5. Bonus
+* Upvotes on posts will be displayed next to each post on the home page
+* Upvoting without signing will redirect the user to sign-in
+* Signed-in users can upvote a post or comment
 
 
