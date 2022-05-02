@@ -21,15 +21,16 @@
 * Signed-in users will be redirected to a form to post a car when they press the "POST" button in nav
 * Nav bar will be displayed on the top of all pages
 * Sign-in and sign-up button will redirect users to each route
+* Hovering over the search tag will give the user a list of general categories to choose from, and clicking one will give a dropdown menu with more specific search terms, and when they click one they will be redirected to a results page using the categories selected
 
 4. Home Page
 * Lists top ten most recent car posts from newest to oldest
 * When user (signed in or not) clicks on a post the whole car post is displayed as a popup over the home page with information on the selected car
-* 
 
 5. Bonus
 * Upvotes on posts will be displayed next to each post on the home page
 * Upvoting without signing will redirect the user to sign-in
 * Signed-in users can upvote a post or comment
+* User can type out a search and be redirected to a page with all results that match that string
 
 
