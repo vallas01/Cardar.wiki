@@ -1,5 +1,6 @@
 # Database Schema
-**`users`**
+
+## **`users`** 
 ***
 | Column Name | Data Type | Details |
 | ------------- | ------------- | ------------- |
@@ -12,7 +13,7 @@
 | State  | String  | Not Null  |
 
 
-**`cars`**
+## **`cars`**
 ***
 | Column Name | Data Type | Details |
 | ------------- | ------------- | ------------- | 
@@ -23,7 +24,7 @@
 | Color  | String  | Not Null  |
 | Name  | String  | Not Null  |
 
-**`comments`**
+## **`comments`**
 ***
 | Column Name | Data Type | Details |
 | ------------- | ------------- | ------------- | 
