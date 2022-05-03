@@ -13,6 +13,7 @@
 | State  | String  | Not Null  |
 
 
+
 ## **`cars`**
 ***
 | Column Name | Data Type | Details |
