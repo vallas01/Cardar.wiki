@@ -38,22 +38,23 @@ Displays sign up form
 
 
 ## Update
-* /posts/:id
+* posts/:id
 * A user will be able to edit their post to update any details on their car.
 
 ### Acceptance Criteria:
-* Only signed in users will be able to update a new post
+* Only signed in users will be able to update a post
 * An edit button will be attached to posts that the user has created and will allow them to edit a post
 * Users will only be able to edit posts through their user profile
 * Button will direct user to a new screen asking for specific info
 * Update page will have a submit and cancel button
 * If any fields have invalid data, the form should re-render with error messages
-* 
+
 
 ## Delete
-* /posts
-* A delete button will be attached to posts that the user has created and will allow them to delete a post
-* Users will only be able to delete posts through their user profile
+* posts/:id
 * A user will be able to delete their post if they decide not to show off or sell their car anymore.
 
 ### Acceptance Criteria:
+* A delete button will be attached to posts that the user has created and will allow them to delete a post
+* Users will only be able to delete posts through their user profile
+* Display a submit and cancel button after hitting the delete button
