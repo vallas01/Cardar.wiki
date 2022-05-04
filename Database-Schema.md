@@ -32,8 +32,8 @@
 | UpvoteId | integer | not null, foreign key  |
 | OwnerId | integer | not null, foreign key |
 
-ImageId references **`images`** id
-OwnerId references **`users`** id
+ImageId references **`images`** id  
+OwnerId references **`users`** id  
 
 ## **`comments`**
 ***
@@ -44,8 +44,8 @@ OwnerId references **`users`** id
 | CarId | integer | not null, foreign key  |
 | OwnerId | integer | not null, foreign key  |
 
-CarId references **`cars`** id
-OwnerId references **`users`** id
+CarId references **`cars`** id  
+OwnerId references **`users`** id  
 
 
 ## **`images`**
@@ -58,5 +58,5 @@ OwnerId references **`users`** id
 | CarId | integer | not null, foreign key  |
 | UserId | integer | not null, foreign key  |
 
-CarId references **`cars`** id
-UserId references **`users`** id
+CarId references **`cars`** id  
+UserId references **`users`** id  
