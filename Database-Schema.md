@@ -25,7 +25,7 @@
 | Year  | integer  | Not Null  |
 | Color  | String  | Not Null  |
 | Name  | String  | Not Null  |
-| Accidents | string | not null  |
+| Accidents | integer | not null  |
 | Extra Features | string | not null  |
 | Description  | string | not null  |
 | ImageId | integer | not null, foreign key |
