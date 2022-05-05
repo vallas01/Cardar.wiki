@@ -28,11 +28,9 @@
 | Accidents | integer | not null  |
 | Extra Features | string | not null  |
 | Description  | string | not null  |
-| ImageId | integer | not null, foreign key |
 | UpvoteId | integer | not null, foreign key  |
 | OwnerId | integer | not null, foreign key |
 
-ImageId references **`images`** id  
 OwnerId references **`users`** id  
 
 ## **`comments`**
