@@ -47,6 +47,13 @@ Displays user profile form
     * Posts can only be deleted on their user profile.
 
 
+# /posts/new
+Create a new post
+* GET/POST
+* Signed in users will be given a form to fill out with specified information (Make, Model, Year, Description, Accidents, Image URL)
+* Hitting submit will redirect user to profile page
+* Error messages will appear if form is incorrectly filled out
+
 # /posts/:id/
 Displays all posts of a specified search
 * GET
