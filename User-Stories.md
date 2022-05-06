@@ -10,7 +10,7 @@
 * If any fields have invalid data, the form should re-render with error messages
 
 # Read
-* /search
+* /posts
 * /posts/:id
 * A user will be able to search for a specific car that they are interested in.
 
