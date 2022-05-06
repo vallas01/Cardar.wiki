@@ -50,10 +50,12 @@ Displays user profile form
 # /posts/:id/
 Displays all posts of a specified search
 * Only images of cars will show up
-* To display more info on a car, users will click on an image and a box will (potentially) dynamically show up.
+* To display more info on a car, users will click on an image and a box will be taken to the that car post profile.
 
   ## /posts/:id/:id(\\d+)
   Displays a post of a specified search
   * GET /post/:id
   * POST /post/:id
-  *
+  * Post will display info about car and have a comment section with a comment box. 
+  * When clicked on, signed in user will be able to add a new comment.
+  * Users will also be able to edit and delete their comment dynamically.
