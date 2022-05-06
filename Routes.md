@@ -18,8 +18,8 @@ Displays sign up form
 * When scrolling down to the top 10 most recent posts, the search bar will travel up to the nav bar
 * Users can click on any post to see more info on the car
 * Top left in navbar will have the Cardar logo
-## Signed In User
-* User will be given an option to view their profile, add a car and a logout button in nav bar
+  ### Signed In User
+  * User will be given an option to view their profile, add a car and a logout button in nav bar
 
 # /users/:id
 Displays user profile form
