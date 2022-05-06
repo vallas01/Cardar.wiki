@@ -12,9 +12,13 @@ Displays sign up form
 * Shows lists of cars of 10 most recent posts and nav bar at the top of the page containing a search bar and sign in/sign up/user icons.
 * 
 
-# /user/:id
+# /users/:id
 Displays user profile form
-* GET /user/:id
+* GET /users/:id
+* Only signed in users can see profile pages
+* Profile page will contain user information and their posts.
+* Users can only find other users through posts and comments.
+* Non signed in users will be directed to sign up in order to view user profiles.
 
 
 # /post/:id
