@@ -6,15 +6,14 @@
 * When they logout they are redirected to home page
 * Must authenticate user when making a post or edit
 * After user sign-in/sign-up user will be redirected to their profile page
-* User Profile can be returned in any users (signed in or not) search
+* User Profile can be returned in any users (signed-in or not) search
 
 
 ### 2. Car Posts
-* Signed in users can edit their car posts, and comment on other users' car posts
-* Signed in users can create car posts using car posts form
-* Posts can be returned in any users (signed in or not) search
-* Users can edit their own comments when signed in
-* 
+* Signed-in users can edit their car posts, and comment on other users' car posts
+* Signed-in users can create car posts using car posts form
+* Posts can be returned in any users (signed-in or not) search
+* Users can edit their own comments when signed-in
 
 ### 3. Navigation
 * Can search for posts and users through a nav bar without needing to sign-in, and redirects the user to a search results page
@@ -25,11 +24,11 @@
 
 ### 4. Home Page
 * Lists top ten most recent car posts from newest to oldest
-* When user (signed in or not) clicks on a post the whole car post is displayed as a popup over the home page with information on the selected car
+* When user (signed-in or not) clicks on a post the whole car post is displayed as a popup over the home page with information on the selected car
 
 ### 5. Bonus
 * Upvotes on posts will be displayed next to each post on the home page
-* Upvoting without signing will redirect the user to sign-in
+* Upvoting without signing-in will redirect the user to sign-in
 * Signed-in users can upvote a post or comment
 * User can type out a search and be redirected to a page with all results that match that string
 
