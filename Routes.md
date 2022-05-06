@@ -1,14 +1,12 @@
 # /login
 Displays login form
-* GET /login
-* POST /login
+* GET/POST /login
 * Form will ask user to enter their username and password and submit
 * Error messages will appear if form is incorrectly filled out
 
 # /signup
 Displays sign up form
-* GET /signup
-* POST /signup
+* GET/POST /signup
 * Form will ask user to enter username, password, full name, email, state, and confirmation password and submit
 * Error messages will appear if form is incorrectly filled out
 
@@ -32,6 +30,7 @@ Displays user profile form
 * Non signed in users will be directed to sign up in order to view user profiles.
 
   ## /posts/:id
+  * GET
   * displays a post of a specific user
   * User will be able to delete and edit.
   * Displays image of car and related information about car.
@@ -50,13 +49,13 @@ Displays user profile form
 
 # /posts/:id/
 Displays all posts of a specified search
+* GET
 * Only images of cars will show up
 * To display more info on a car, users will click on an image and a box will be taken to the that car post profile.
 
   ## /posts/:id/:id(\\d+)
   Displays a post of a specified search
-  * GET /post/:id
-  * POST /post/:id
+  * GET/POST /post/:id
   * Post will display info about car and have a comment section with a comment box. 
   * When clicked on, signed in user will be able to add a new comment.
     * Non signed in users will be redirected to the sign up form when comment box is clicked.
