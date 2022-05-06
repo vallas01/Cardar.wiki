@@ -12,6 +12,7 @@ Displays sign up form
 
 # /
 * GET /
+* Home page
 * Shows lists of cars of 10 most recent posts and nav bar at the top of the page containing a sign in/sign up/user icons.
 * A search bar will be in the middle of screen.
   * Search bar will contain specific fields to narrow down search
@@ -32,8 +33,9 @@ Displays user profile form
   ## /posts/:id
   * GET
   * displays a post of a specific user
-  * User will be able to delete and edit.
   * Displays image of car and related information about car.
+  * Signed in users will be able to see their comments in a different color with a delete and edit button.
+  * Non signed in users will see comments in black text.
     
     ### /posts/:id/edit
     * GET/POST
@@ -67,4 +69,4 @@ Displays all posts of a specified search
   * When clicked on, signed in user will be able to add a new comment.
     * Non signed in users will be redirected to the sign up form when comment box is clicked.
   * Users will also be able to edit and delete their comment dynamically.
-  * * Error messages will appear if comment exceeds character count.
+  * Error messages will appear if comment exceeds character count.
