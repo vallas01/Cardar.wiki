@@ -14,17 +14,24 @@
 * Signed-in users can create car posts using car posts form
 * Posts can be returned in any users (signed-in or not) search
 * Users can edit their own comments when signed-in
+* A signed-in user can click on another user's profile through their post, and view the user's profile
+* A nonsigned-in user will be redirected to sign-in page after clicking on another user's profile through their post
+* A signed-in user can click on another user's profile through their comment, and view the user's profile
+* A nonsigned-in user will be redirected to sign-in page after clicking on another user's profile through their comment
 
 ### 3. Navigation
 * Can search for posts and users through a nav bar without needing to sign-in, and redirects the user to a search results page
 * Signed-in users will be redirected to a form to post a car when they press the "POST" button in nav
 * Nav bar will be displayed on the top of all pages
-* Sign-in and sign-up button will redirect users to each route
+* Sign-in and sign-up button will redirect nonsigned-in users to each route
+* After sign-in/sign-up a button to logout will replace the sign-in/sign-up buttons
+* A signed-in user will have a button in the nav to add a post, the button will redirect 
 * Hovering over the search tag will give the user a list of general categories to choose from, and clicking one will give a dropdown menu with more specific search terms, and when they click one they will be redirected to a results page using the categories selected
 
 ### 4. Home Page
 * Lists top ten most recent car posts from newest to oldest
 * When user (signed-in or not) clicks on a post the whole car post is displayed as a popup over the home page with information on the selected car
+
 
 ### 5. Bonus
 * Upvotes on posts will be displayed next to each post on the home page
