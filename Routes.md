@@ -38,13 +38,14 @@ Displays user profile form
     
     ### /posts/:id/edit
     * GET/POST
-    * Users will be taken to a form to edit a post under the specified fields
+    * Users will be able to edit a post under the specified fields dynamically
     * Error messages will appear if form is incorrectly filled out
 
     ###  /posts/:id/delete
     * GET/POST
     * Users can choose to delete their post and will be asked to confirm whether they would like their post to be deleted upon clicking
-    * User's post will dynamically delete and will be redirected to user profile.
+    * Users will be able to dynamically delete their post.
+    * Posts can only be deleted on their user profile.
 
 
 # /posts/:id/
@@ -58,4 +59,6 @@ Displays all posts of a specified search
   * POST /post/:id
   * Post will display info about car and have a comment section with a comment box. 
   * When clicked on, signed in user will be able to add a new comment.
+    * Non signed in users will be redirected to the sign up form when comment box is clicked.
   * Users will also be able to edit and delete their comment dynamically.
+  * * Error messages will appear if comment exceeds character count.
