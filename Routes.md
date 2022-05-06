@@ -10,7 +10,6 @@ Displays sign up form
 
 # /
 * Shows lists of cars of 10 most recent posts and nav bar at the top of the page containing a search bar and sign in/sign up/user icons.
-* 
 
 # /users/:id
 Displays user profile form
@@ -20,8 +19,10 @@ Displays user profile form
 * Users can only find other users through posts and comments.
 * Non signed in users will be directed to sign up in order to view user profiles.
 
+# /posts
+Displays all posts of a specified search
 
-# /post/:id
+## /posts/:id
 Displays a post and allows user who owns it to edit
 * GET /post/:id
 * PUT /post/:id
