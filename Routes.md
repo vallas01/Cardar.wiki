@@ -2,14 +2,26 @@
 Displays login form
 * GET /login
 * POST /login
+* Form will ask user to enter their username and password and submit
+* Error messages will appear if form is incorrectly filled out
 
 # /signup
 Displays sign up form
 * GET /signup
 * POST /signup
+* Form will ask user to enter username, password, full name, email, state, and confirmation password and submit
+* Error messages will appear if form is incorrectly filled out
 
 # /
-* Shows lists of cars of 10 most recent posts and nav bar at the top of the page containing a search bar and sign in/sign up/user icons.
+* GET /
+* Shows lists of cars of 10 most recent posts and nav bar at the top of the page containing a sign in/sign up/user icons.
+* A search bar will be in the middle of screen.
+  * Search bar will contain specific fields to narrow down search
+* When scrolling down to the top 10 most recent posts, the search bar will travel up to the nav bar
+* Users can click on any post to see more info on the car
+* Top left in navbar will have the Cardar logo
+## Signed In User
+* User will be given an option to view their profile, add a car and a logout button in nav bar
 
 # /users/:id
 Displays user profile form
@@ -19,10 +31,29 @@ Displays user profile form
 * Users can only find other users through posts and comments.
 * Non signed in users will be directed to sign up in order to view user profiles.
 
-# /posts
-Displays all posts of a specified search
+  ## /posts/:id
+  * displays a post of a specific user
+  * User will be able to delete and edit.
+  * Displays image of car and related information about car.
+    
+    ### /posts/:id/edit
+    * GET/POST
+    * Users will be taken to a form to edit a post under the specified fields
+    * Error messages will appear if form is incorrectly filled out
 
-## /posts/:id
-Displays a post and allows user who owns it to edit
-* GET /post/:id
-* PUT /post/:id
+    ###  /posts/:id/delete
+    * GET/POST
+    * Users can choose to delete their post and will be asked to confirm whether they would like their post to be deleted upon clicking
+    * User's post will dynamically delete and will be redirected to user profile.
+
+
+# /posts/:id/
+Displays all posts of a specified search
+* Only images of cars will show up
+* To display more info on a car, users will click on an image and a box will (potentially) dynamically show up.
+
+  ## /posts/:id/:id(\\d+)
+  Displays a post of a specified search
+  * GET /post/:id
+  * POST /post/:id
+  *
