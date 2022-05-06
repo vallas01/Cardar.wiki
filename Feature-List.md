@@ -25,7 +25,7 @@
 * Nav bar will be displayed on the top of all pages
 * Sign-in and sign-up button will redirect nonsigned-in users to each route
 * After sign-in/sign-up a button to logout will replace the sign-in/sign-up buttons
-* A signed-in user will have a button in the nav to add a post, the button will redirect 
+* A signed-in user will have a button in the nav to add a post, the button will redirect the user to a new page with a create post form
 * Hovering over the search tag will give the user a list of general categories to choose from, and clicking one will give a dropdown menu with more specific search terms, and when they click one they will be redirected to a results page using the categories selected
 
 ### 4. Home Page
