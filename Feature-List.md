@@ -1,7 +1,7 @@
 # MVP
 
 ### 1. User Profile
-* User Login, create account, delete account, edit account
+* Users can login, create account, delete account, edit account, and logout
 * Can view other user's posts without login (get requests)
 * When they logout they are redirected to home page
 * Must authenticate user when making a post or edit
