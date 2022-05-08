@@ -70,6 +70,14 @@ Displays user profile form
 * Users can only find other users through posts and comments.
 * Non signed in users will be directed to sign up in order to view user profiles.
 
+  ## /users/:id/edit
+  Allows user to edit information on their profile
+  * GET/POST /users/:id/edit
+  * Can edit the following:
+    * Bio
+    * Location
+    * 
+
   ## /users/:id/posts/:id (READ)
   * GET /users/:id/posts/:id
   * displays a post of a specific user
@@ -77,12 +85,12 @@ Displays user profile form
   * Signed in users will be able to see their comments in a different color with a delete and edit button.
   * Non signed in users will see comments in black text.
     
-    ### /users/:id/posts/:id (UPDATE)
+    ### /users/:id/posts/:id (UPDATE) (**DYNAMIC**)
     * PUT/PATCH /users/:id/posts/:id
     * Users will be able to edit a post under the specified fields dynamically
     * Error messages will appear if form is incorrectly filled out
 
-    ###  /users/:id/posts/:id (DELETE)
+    ###  /users/:id/posts/:id (DELETE) (**DYNAMIC**)
     * DELETE /users/:id/posts/:id
     * Users can choose to delete their post and will be asked to confirm whether they would like their post to be deleted upon clicking
     * Users will be able to dynamically delete their post.
