@@ -23,6 +23,10 @@
 * Logout
   * GET /logout
   * Redirects to home page
+  * Signed in users ONLY
+* User profile icon
+  * GET /users/:id
+  * Signed in users ONLY
 
 # /login
 Displays login form
@@ -66,20 +70,20 @@ Displays user profile form
 * Users can only find other users through posts and comments.
 * Non signed in users will be directed to sign up in order to view user profiles.
 
-  ## /posts/:id (READ)
-  * GET
+  ## /users/:id/posts/:id (READ)
+  * GET /users/:id/posts/:id
   * displays a post of a specific user
   * Displays image of car and related information about car.
   * Signed in users will be able to see their comments in a different color with a delete and edit button.
   * Non signed in users will see comments in black text.
     
-    ### /posts/:id (UPDATE)
-    * PUT/PATCH /posts/:id
+    ### /users/:id/posts/:id (UPDATE)
+    * PUT/PATCH /users/:id/posts/:id
     * Users will be able to edit a post under the specified fields dynamically
     * Error messages will appear if form is incorrectly filled out
 
-    ###  /posts/:id (DELETE)
-    * DELETE /posts/:id
+    ###  /users/:id/posts/:id (DELETE)
+    * DELETE /users/:id/posts/:id
     * Users can choose to delete their post and will be asked to confirm whether they would like their post to be deleted upon clicking
     * Users will be able to dynamically delete their post.
     * Posts can only be deleted on their user profile.
