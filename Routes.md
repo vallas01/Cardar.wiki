@@ -76,7 +76,6 @@ Displays user profile form
   * Can edit the following:
     * Bio
     * Location
-    * 
 
   ## /users/:id/posts/:id (READ)
   * GET /users/:id/posts/:id
