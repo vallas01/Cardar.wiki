@@ -37,12 +37,12 @@ Displays user profile form
   * Signed in users will be able to see their comments in a different color with a delete and edit button.
   * Non signed in users will see comments in black text.
     
-    ### /posts/:id/edit
+    ### /posts/:id (edit)
     * PATCH
     * Users will be able to edit a post under the specified fields dynamically
     * Error messages will appear if form is incorrectly filled out
 
-    ###  /posts/:id/delete
+    ###  /posts/:id (delete)
     * DELETE
     * Users can choose to delete their post and will be asked to confirm whether they would like their post to be deleted upon clicking
     * Users will be able to dynamically delete their post.
