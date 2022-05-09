@@ -53,7 +53,7 @@
   * To display more info on a car, users will click on an image and a box will be taken to the that car post profile.
 
   ## /search/:id/:id(\\\d+)
-  * `GET/POST /post/:id`
+  * `GET/POST /search/:id`
     * Displays a post of a specified search
     * Post will display info about car and have a comment section with a comment box. 
     * When clicked on, signed in user will be able to add a new comment.
@@ -77,21 +77,11 @@
       * Location
 
   ## /users/:id/posts/:id (READ)
-  * `GET /users/:id/posts/:id`
-    * displays a post of a specific user
+  * `GET /users/:id/posts/`
+    * displays all posts of a specific user
     * Displays image of car and related information about car.
     * Signed in users will be able to see their comments in a different color with a delete and edit button.
     * Non signed in users will see comments in black text.
-    
-  * `PUT/PATCH /users/:id/posts/:id (UPDATE) (**DYNAMIC**)`
-    * Users will be able to edit a post under the specified fields dynamically
-    * Error messages will appear if form is incorrectly filled out
-
-
-  * `DELETE /users/:id/posts/:id (DELETE) (**DYNAMIC**)`
-    * Users can choose to delete their post and will be asked to confirm whether they would like their post to be deleted upon clicking
-    * Users will be able to dynamically delete their post.
-    * Posts can only be deleted on their user profile.
 
 
 # /posts/new (CREATE)
@@ -100,4 +90,21 @@
   * Signed in users will be given a form to fill out with specified information (Make, Model, Year, Description, Accidents, Image URL)
   * Hitting submit will redirect user to profile page
   * Error messages will appear if form is incorrectly filled out
+
+# /posts/:id (READ)
+  * `GET /posts/:id`
+    * displays a post of a specific user
+    * Displays image of car and related information about car.
+    * Signed in users will be able to see their comments in a different color with a delete and edit button.
+    * Non signed in users will see comments in black text.
+    
+  * `PUT/PATCH /posts/:id (UPDATE) (**DYNAMIC**)`
+    * Users will be able to edit a post under the specified fields dynamically
+    * Error messages will appear if form is incorrectly filled out
+
+
+  * `DELETE /posts/:id (DELETE) (**DYNAMIC**)`
+    * Users can choose to delete their post and will be asked to confirm whether they would like their post to be deleted upon clicking
+    * Users will be able to dynamically delete their post.
+    * Posts can only be deleted on their user profile.
 
