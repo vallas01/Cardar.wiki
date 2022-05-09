@@ -15,11 +15,11 @@
 * `GET /search`
   * Search button
   * When scrolling down to the top 10 most recent posts, the search bar will travel up to the nav bar
-* `GET /login`
+* `GET /users/login`
   * Login
-* `GET /register`
+* `GET /users/register`
   * Register
-* `GET /logout`
+* `GET /users/logout`
   * Logout
   * Redirects to home page
   * Signed in users ONLY
@@ -27,13 +27,13 @@
   * User profile icon
   * Signed in users ONLY
 
-# /login
+# /users/login
 * `GET/POST /login`
   * Displays login form
   * Form will ask user to enter their username and password and submit
   * Error messages will appear if form is incorrectly filled out
 
-# /register
+# /users/register
 * `GET/POST /register`
   * Displays sign up form
   * Form will ask user to enter username, password, full name, email, state, and confirmation password and submit
