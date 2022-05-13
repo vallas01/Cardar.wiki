@@ -19,7 +19,7 @@
 * A signed-in user can click on another user's profile through their comment, and view the user's profile
 * A nonsigned-in user will be redirected to sign-in page after clicking on another user's profile through their comment
 
-### 3. Navigation
+### 3. Search
 * Can search for posts and users through a nav bar without needing to sign-in, and redirects the user to a search results page
 * Signed-in users will be redirected to a form to post a car when they press the "POST" button in nav
 * Nav bar will be displayed on the top of all pages
