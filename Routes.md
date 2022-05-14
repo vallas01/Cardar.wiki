@@ -88,7 +88,7 @@
 * `GET/POST /posts/new`
   * Create a new post
   * Signed in users will be given a form to fill out with specified information (Make, Model, Year, Description, Accidents, Image URL)
-  * Hitting submit will redirect user to profile page
+  * Hitting submit will redirect user to posts/:id so that they can see the result of their post
   * Error messages will appear if form is incorrectly filled out
 
 # /posts/:id (READ)
